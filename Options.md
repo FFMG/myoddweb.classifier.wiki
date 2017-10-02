@@ -42,7 +42,7 @@ If a word probability for all the categories is more than the given percentage, 
 
 Leave that value at 50% unless you know what you are doing... changing this could really mess things up.
 
-### Minimum category percent
+### Minimum category percent (0.7.0.3)
 
 The minimum percentage a category must be to be 'classified'.
 If the classifier is 70% sure what a messages belongs to a category, but the minimum category percent value is 80% then the message will not be classified at all.
