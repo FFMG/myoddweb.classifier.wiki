@@ -36,7 +36,18 @@ What weight to use when the user trains the message directly.
 
 ## Misc (Miscellaneous)
 
-### Automatically use new messages for trainning
+### Common word percent
+
+If a word probability for all the categories is more than the given percentage, then the word is ignored.
+
+Leave that value at 50% unless you know what you are doing... changing this could really mess things up.
+
+### Minimum category percent
+
+The minimum percentage a category must be to be 'classified'.
+If the classifier is 70% sure what a messages belongs to a category, but the minimum category percent value is 80% then the message will not be classified at all.
+
+### Automatically use new messages for training
 
 Not recommended, this makes the assumption that the classifier is always correct and must learn from all new messages.
 Effectively learn more and more from all messages and only 'un-learn' when the user makes a correction.
