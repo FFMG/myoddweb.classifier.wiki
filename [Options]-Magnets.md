@@ -1,0 +1,1 @@
+![Options](https://github.com/FFMG/myoddweb.classifier/blob/master/media/options/magnets.0.7.png)
