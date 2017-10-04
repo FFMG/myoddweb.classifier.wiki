@@ -60,6 +60,11 @@ You can of course change the classification if it was not correct.
 
 Before moving/classifying a message, we want to give other rules a chance to fire. You can increase the delay depending on the type of rules you use.
 
+You can enter a value of '0', this will cause the message to be processed 'realtime', (or near real time).
+This might cause some rules to not fire, (such as alerts for example) (0.7.0.4).
+
+If you are happy with your rules **before** classification then you can add a 2 or 3 seconds delay before processing. 
+
 ### Check unprocessed emails on startup
 
 In certain cases, (on exchanges for example), emails are moved to folders even if the mail application is not running.
