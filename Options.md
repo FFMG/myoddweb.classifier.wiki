@@ -56,6 +56,14 @@ When a magnet is used, we will use the message for training, this is valuable in
 
 You can of course change the classification if it was not correct.
 
+### Automatically use new messages moved to folders for training (0.7.0.5)
+
+When a message is manually moved to a folder, myoddweb.classifier will attempt to train the message. If a message is wrongly classified as "Ham" and you move it to the "Spam" folder, then the message will be used to classify other "Spam" messages.
+
+#### Confirm training category when multiple choices (0.7.0.5)
+
+When a message is moved manually, the folder could be used for more than one category, in that case myoddweb.classifier will need to ask the user to select the proper training category.
+
 ### Delay before classification (0.7.0.2)
 
 Before moving/classifying a message, we want to give other rules a chance to fire. You can increase the delay depending on the type of rules you use.
